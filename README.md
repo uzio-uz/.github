@@ -12,6 +12,7 @@ This repository contains no application code. GitHub reads these files to provid
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Community code of conduct |
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | Default issue forms (bug report, feature request) |
 | [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) | Default pull request template |
+| [`LICENSE`](LICENSE) | Apache License 2.0 |
 
 Individual repositories can override any of these files by adding their own copy.
 
